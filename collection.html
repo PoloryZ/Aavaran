@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA Studio — Collection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">AURA<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html" class="active">Collection</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow reveal">CATALOG</p>
+        <h1 class="reveal delay-1">Our Collection</h1>
+        <p class="reveal delay-2">Browse our curated lineup of everyday objects. Filter by category below.</p>
+
+        <div class="filter-bar reveal delay-3">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="lighting">Lighting</button>
+          <button class="filter-btn" data-filter="ceramics">Ceramics</button>
+          <button class="filter-btn" data-filter="desk">Desk</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="product-grid" id="productGrid">
+          <!-- Replace .product-img divs with <img src="images/your-photo.jpg" alt="..."> when ready -->
+
+          <article class="product-card reveal" data-category="lighting">
+            <div class="product-img tone-1"><span>Halo Lamp</span></div>
+            <div class="product-info">
+              <span class="tag">Lighting</span>
+              <h3>Halo Ambient Lamp</h3>
+              <p>Warm diffused LED glow in matte anodized aluminum.</p>
+              <div class="product-footer">
+                <span class="price">$120</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal delay-1" data-category="ceramics">
+            <div class="product-img tone-2"><span>Stone Vase</span></div>
+            <div class="product-info">
+              <span class="tag">Ceramics</span>
+              <h3>Kuro Matte Vase</h3>
+              <p>Hand-thrown stoneware with a raw volcanic glaze.</p>
+              <div class="product-footer">
+                <span class="price">$68</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal delay-2" data-category="desk">
+            <div class="product-img tone-3"><span>Desk Tray</span></div>
+            <div class="product-info">
+              <span class="tag">Desk</span>
+              <h3>Monolith Valet Tray</h3>
+              <p>Machined solid walnut tray for keys, watches, and pens.</p>
+              <div class="product-footer">
+                <span class="price">$54</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="ceramics">
+            <div class="product-img tone-4"><span>Pour-Over Set</span></div>
+            <div class="product-info">
+              <span class="tag">Ceramics</span>
+              <h3>Solis Coffee Dripper</h3>
+              <p>Ribbed ceramic pour-over paired with a matching carafe.</p>
+              <div class="product-footer">
+                <span class="price">$85</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal delay-1" data-category="lighting">
+            <div class="product-img tone-5"><span>Arc Sconce</span></div>
+            <div class="product-info">
+              <span class="tag">Lighting</span>
+              <h3>Arc Wall Sconce</h3>
+              <p>Minimalist sculptural wall fixture with dimmable warmth.</p>
+              <div class="product-footer">
+                <span class="price">$165</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal delay-2" data-category="desk">
+            <div class="product-img tone-6"><span>Stand</span></div>
+            <div class="product-info">
+              <span class="tag">Desk</span>
+              <h3>Lift Laptop Stand</h3>
+              <p>Ergonomic angled stand crafted from bead-blasted steel.</p>
+              <div class="product-footer">
+                <span class="price">$95</span>
+                <a href="contact.html" class="link-btn">Inquire &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 AURA Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
